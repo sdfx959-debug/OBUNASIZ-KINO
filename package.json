@@ -1,0 +1,16 @@
+{
+  "name": "telegram-movie-bot",
+  "version": "1.0.0",
+  "description": "Multi-language Telegram Movie Bot by Code",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "grammy": "^1.23.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "type": "module"
+}
